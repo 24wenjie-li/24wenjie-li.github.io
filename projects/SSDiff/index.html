@@ -16,26 +16,40 @@
   <div id="content">
     <div class="head">
       <h1>
-        Self-Supervised Selective-Guided Diffusion Model <br>
-        for Old-Photo Face Restoration
+        HiFiPix: Bringing High-Fidelity Real-World Super-Resolution <br>
+        Back to Pixel Space
       </h1> 
       <!--=================Authors==========================-->
       <div class="authors">
-        <a href="https://24wenjie-li.github.io/" target="_blank">Wenjie Li<sup class="author-number">1</sup></a> 
+        <a href="https://24wenjie-li.github.io/" target="_blank">Wenjie Li<sup class="author-number">1,2</sup></a> 
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="https://openreview.net/profile?id=~Xiangyi_Wang2" target="_blank">Xiangyi Wang<sup class="author-number">1</sup></a> 
+        <a href="https://scholar.google.com/citations?user=mmtNSisAAAAJ&hl=zh-CN" target="_blank">Du Chen<sup class="author-number">2</sup></a> 
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="https://openreview.net/profile?id=~Hui_Wang8" target="_blank">Hui Wang<sup class="author-number">2</sup></a> 
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="https://openreview.net/profile?id=~Linlong_Fan3" target="_blank">Linlong Fan<sup class="author-number">2</sup></a> 
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="https://youweilyu.github.io/" target="_blank">Youwei Lv<sup class="author-number">2</sup></a> 
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="https://openreview.net/profile?id=~Zeyi_Chen2" target="_blank">Zeyi Chen<sup class="author-number">2,3</sup></a> 
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="https://openreview.net/profile?id=~Zehan_Chen3" target="_blank">Zehan Chen<sup class="author-number">2,3</sup></a> 
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="https://scholar.google.com/citations?hl=zh-CN&user=Pcsml4oAAAAJ" target="_blank">Jinwei Chen<sup class="author-number">2</sup></a> 
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
         <a href="https://gh-home.github.io/" target="_blank">Heng Guo<sup class="author-number">1</sup></a> 
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="https://guangweigao.github.io/" target="_blank">Guangwei Gao<sup class="author-number">2</sup></a>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
         <a href="https://zhanyuma.cn/index.html" target="_blank">Zhanyu Ma<sup class="author-number">1</sup></a>
+        <a href="https://fqnchina.github.io/" target="_blank">Qingnan Fan<sup class="author-number">2</sup></a>
       </div>
       <div class="affiliations">
           <sup class="affiliation-number">1</sup>Beijing University of Posts and Telecommunications
       </div>
       <div class="affiliations">
-          <sup class="affiliation-number">2</sup>Nanjing University of Science and Technology
+          <sup class="affiliation-number">2</sup>vivo
+      </div>
+      <div class="affiliations">
+          <sup class="affiliation-number">2</sup>Zhejiang University
       </div>
     
       <!--=================Tabs==========================-->
@@ -51,59 +65,52 @@
       <div class="row">
           <div class="col-md-3">
             <div class="imgcmp-container">
-              <img src="assets/img/SSDiff/img_050_00.png" class="imgcmp-before">
-              <img src="assets/img/SSDiff/img_050_00_ours.png" class="imgcmp-after">
+              <img src="assets/img/HiFiPix/005.png" class="imgcmp-before">
+              <img src="assets/img/HiFiPix/005_1.png" class="imgcmp-after">
             </div> <!-- .imgcmp-container -->
           </div> <!-- .col-md-4 -->
           <div class="col-md-3">
             <div class="imgcmp-container">
-              <img src="assets/img/SSDiff/img_283_00.png" class="imgcmp-before">
-              <img src="assets/img/SSDiff/img_283_00_ours.png" class="imgcmp-after">
+              <img src="assets/img/HiFiPix/011.png" class="imgcmp-before">
+              <img src="assets/img/HiFiPix/011_1.png" class="imgcmp-after">
             </div> <!-- .imgcmp-container -->
           </div> <!-- .col-md-4 -->
           <div class="col-md-3">
             <div class="imgcmp-container">
-              <img src="assets/img/SSDiff/img_054_00.png" class="imgcmp-before">
-              <img src="assets/img/SSDiff/img_054_00_ours.png" class="imgcmp-after">
+              <img src="assets/img/HiFiPix/146.png" class="imgcmp-before">
+              <img src="assets/img/HiFiPix/146_1.png" class="imgcmp-after">
             </div> <!-- .imgcmp-container -->
           </div> <!-- .col-md-4 -->
           <div class="col-md-3">
             <div class="imgcmp-container">
-              <img src="assets/img/SSDiff/img_231_00.png" class="imgcmp-before">
-              <img src="assets/img/SSDiff/img_231_00_ours.png" class="imgcmp-after">
+              <img src="assets/img/HiFiPix/250.png" class="imgcmp-before">
+              <img src="assets/img/HiFiPix/250_1.png" class="imgcmp-after">
             </div> <!-- .imgcmp-container -->
           </div> <!-- .col-md-4 -->
         </div> <!-- .row -->
     </div> <!-- .section -->
 
-    <!--=================Demo==========================-->
-    <!-- <div class="section">
-      <iframe width="872" height="491" src="https://www.youtube.com/embed/d3VDpkXlueI"
-              title="YouTube video player" frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen></iframe>
-    </div>  -->
 
     <!--=================Materials==========================-->
     <div class="section">
       <h2>Materials</h2>
       <div class="row">
         <div class="col-4 text-center">
-            <a href="https://arxiv.org/pdf/2510.12114" target="_blank" class="imageLink"><img
+            <a href="https://arxiv.org/abs/2610.35515" target="_blank" class="imageLink"><img
                   src="Arxiv_logo.png" , height="120"></a><br><br>
-            <a href="https://arxiv.org/pdf/2510.12114" disabled target="_blank">Paper (arXiv)</a>
+            <a href="https://arxiv.org/abs/2610.35515" disabled target="_blank">Paper (arXiv)</a>
         </div> <!-- .col-4 -->
         <div class="col-4 text-center">
             <a href="" target="_blank" class="imageLink"><img
                   src="icon_dataset.png" , height="120"></a><br>
-            VintageFace Dataset<br>
-            (<a href="https://drive.google.com/file/d/1D-2_0fHxtGs6jA32EdtZ2tFdGi3774im/view?usp=drive_link" target="_blank">Google Drive</a>)
+            Dual-Q-Bench<br>
+            (<a href="" target="_blank">Google Drive</a>)
         </div> <!-- .col-4 -->
         <div class="col-4 text-center">
-            <a href="https://github.com/PRIS-CV/SSDiff" target="_blank" class="imageLink"><img
+            <a href="https://github.com/24wenjie-li/HiFiPix" target="_blank" class="imageLink"><img
                   src="icon_github.png" , height="120"></a><br>
             <br>
-            <a href="https://github.com/PRIS-CV/SSDiff" target="_blank">Codes (Github)</a>
+            <a href="https://github.com/24wenjie-li/HiFiPix" target="_blank">Codes (Github)</a>
         </div> <!-- .col-4 -->
       </div> <!-- .row -->
     </div> <!-- .section -->
@@ -113,79 +120,40 @@
     <div id="abstract" class="section">
       <h2>Abstract</h2>
       <br>
-      <p>Old-photo face restoration poses significant challenges due to compounded degradations such as breakage, 
-        fading, and severe blur. Existing pre-trained diffusion-guided methods either rely on explicit degradation 
-        priors or global statistical guidance, which struggle with localized artifacts or face color. We propose 
-        <b>Self-Supervised Selective-Guided Diffusion (SSDiff)</b>, a framework that leverages pseudo-reference faces 
-        generated by a pre-trained diffusion model under weak guidance. These pseudo-labels exhibit structurally 
-        aligned contours and natural colors, enabling region-specific restoration via staged supervision: structural 
-        guidance applied throughout the denoising process and color refinement in later steps, aligned with the 
-        coarse-to-fine nature of diffusion. By incorporating face parsing maps and scratch masks, our method selectively 
-        restores breakage regions while avoiding identity mismatch. We further construct VintageFace, a 300-image 
-        benchmark of real old face photos with varying degradation levels. <b>SSDiff</b> outperforms existing GAN-based 
-        and diffusion-based methods in perceptual quality, fidelity, and regional controllability. 
+      <p>Diffusion-based real-world image super-resolution suffers from limited reconstruction fidelity due to information loss in VAE-based latent representations. Recently,
+         pixel-space diffusion models offer a promising high-faithfulness alternative by
+         avoiding latent compression, but adapting them to Real-ISR remains challenging
+         due to inherent patch boundary artifacts and degraded generative capability. To
+         address the issues and maximize the potential of pretrained pixel-space diffusion
+         models, we propose HiFiPix, a pixel-space Real-ISR framework capable of ultra
+         high-fidelity reconstruction and fine-grained visual generation effects. To suppress patch boundary artifacts, we penalize unrealistic high-frequency periodic
+         components with a Cross-Scale Wavelet Discriminator (CWSD) for image-level
+         supervision, and Mixup Contrastive Self-Distillation (MixCSD) for intermediate
+         representation regularization. Furthermore, we uncover a heterogeneous generationfidelity 
+         trade-off across low-rank adapters (LoRA) and propose Selective LoRA Pruning (LoRA-SP) to 
+         adaptively prune LoRA layers, enhancing generative capability with minimal 
+         deterioration of reconstruction fidelity. Extensive experiments demonstrate that HiFiPix consistently outperforms existing state-of-the-art
+         latent-space methods in terms of both restoration accuracy and perceptual quality
+         by a large margin.
       </p>
     </div> <!-- .section -->
     <!--=================Method==========================-->
     <div id="method" class="section">
       <h2>Method</h2>
       <br>
-       <img src="assets/img/SSDiff/network.png"> 
-      <!-- <h5 class="text-center">Overview of SSDiff</h5> -->
+       <img src="assets/img/HiFiPix/network.png"> 
+      <!-- <h5 class="text-center">Overview of HiFiPix</h5> -->
       <p>
-        <strong>Overview of our SSDiff:</strong> (a) We first generate pseudo labels for faces using a pre-trained generative diffusion model under weak guidance.
-        (b) Under strong guidance in pre-trained generative diffusion model, we employ pseudo-labeled faces and apply 
-        diffusion guidance techniques to first perform selective restoration, followed by selective colouring. 
+        <strong>Overview of our HiFiPix:</strong> . We introduce MixCSD and CSWD to alleviate patch boundary
+                artifacts, and propose LoRA-SP to enhance the model’s generative capability
       </p>
     </div> <!-- .section -->
     
     <!--=================Results==========================-->
-    <div id="results" class="section-control">
-      <h2>Process of Our SSDiff</h2>
-      <br>
-      <div class="row">
-          <div class="col-md-6">
-            <div class="row-group">
-              <div class="row">
-                <div class="col-md-6">
-                  <img src="assets/img/SSDiff/process/input.png">
-                  <div class="text-center" style="margin-top: 5px">Real Old Photo</div>
-                </div> <!-- .col-md-6 -->
-                <div class="col-md-6">
-                  <img src="assets/img/SSDiff/process/fake.png">
-                  <div class="text-center" style="margin-top: 5px">Pseudo-label</div>
-                </div> <!-- .col-md-6 -->
-              </div> <!-- .row -->
-            </div> <!-- .row-group -->
-          </div> <!-- .col-md-6 -->
-          
-          <div class="col-md-6">
-            <div class="row-group">
-              <div class="row">
-                <div class="col-md-6">
-                  <img src="assets/img/SSDiff/process/Gif.gif">
-                  <div class="text-center" style="margin-top: 5px">Reverse Diffusion</div>
-                </div> <!-- .col-md-6 -->
-                <div class="col-md-6">
-                  <img src="assets/img/SSDiff/process/output.png">
-                  <div class="text-center" style="margin-top: 5px">Output</div>
-                </div> <!-- .col-md-6 -->
-              </div> <!-- .row -->
-            </div> <!-- .row-group -->
-          </div> <!-- .col-md-6 -->
-        
-
-        </div> <!-- .row -->
-      <!-- <div class="text-center" style="margin-top: 15px">
-        <h5 class="text-center">Controllable Transitions between Image Quality and Fidelity.</h5>
-        (A smaller <b><i>w</i></b> tends to produce a high-quality result while a larger <b><i>w</i></b> improves the fidelity.)
-      </div>   -->
-    </div>
-
     <div id="results" class="section">
       <h2>Results</h2>
       <br>
-      <img src="assets/img/SSDiff/results.jpg">
+      <img src="assets/img/HiFiPix/results.jpg">
       
     </div> <!-- .section -->  
 
@@ -193,11 +161,11 @@
     <div id="citation" class="section">
       <h2>Citation</h2>
       <p>If you find our paper or data useful for your research, please consider citing our work:</p>
-      <pre>@inproceedings{li2025self,
-        title={Self-Supervised Selective-Guided Diffusion Model for Old-Photo Face Restoration},
-        author={Li, Wenjie and Wang, Xiangyi and Guo, Heng and Gao, GuangWei and Ma, Zhanyu},
-        booktitle={NeurIPs},
-        year={2025}
+      <pre>@inproceedings{li2026hifipix,
+        title={HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space},
+        author={Li, Wenjie and Chen, Du and Wang, Hui and Fan, Linlong and Lv, Youwei and Chen, Zeyi and Chen, Zehan and Chen, Jinwei and Guo, Heng and Ma, Zhanyu and others},
+        booktitle={ICLR},
+        year={2027}
       }
 </pre>
     </div> <!-- .section -->
